@@ -1,8 +1,8 @@
 # Min Requirements for project to run
--Mobile Device or emulator running Android Jellybean (API 19)
--Android Studio 3.0
--Active internet connection for dependency downloads
--SDK Version 29 installation
+-Mobile Device or emulator running Android Jellybean (API 19)<br>
+-Android Studio 3.0<br>
+-Active internet connection for dependency downloads<br>
+-SDK Version 29 installation<br>
 
 # Step 1.
 ## Clone project for either terminal or your preferred interface
